@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 899,
-    "timeDay": 1206,
-    "timeWeek": 1186,
-    "timeMonth": 965,
-    "timeYear": 910,
+    "time": 900,
+    "timeDay": 1213,
+    "timeWeek": 1108,
+    "timeMonth": 966,
+    "timeYear": 912,
     "dailyMinutesDown": {}
   },
   {
@@ -23,18 +23,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/demo.erm4sn.com.ico",
     "slug": "erm-4-sn-demo",
     "status": "down",
-    "uptime": "71.38%",
+    "uptime": "71.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 134,
-    "timeDay": 44,
-    "timeWeek": 50,
-    "timeMonth": 51,
+    "time": 133,
+    "timeDay": 50,
+    "timeWeek": 48,
+    "timeMonth": 50,
     "timeYear": 83,
     "dailyMinutesDown": {
-      "2026-12-01": 24,
+      "2026-12-02": 1204,
+      "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
       "2026-11-28": 1440,
@@ -397,8 +398,7 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
-      "2025-12-02": 1440
+      "2025-12-03": 1440
     }
   }
 ]
